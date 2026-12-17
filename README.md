@@ -104,6 +104,8 @@ python main.py
 The backend will be available at `http://localhost:8000`.
 Open `http://localhost:8000/app/` for the Web UI.
 
+> **Remote GPU server:** Keep `ssh -N -L 8000:localhost:8000 USER@GPU_HOST` running on your local PC to access the dashboard and OBS overlay at `localhost:8000` (replace `USER` and `GPU_HOST` with your SSH login details).
+
 ### 2. Local Vision Engine (Your PC)
 
 ```bash
