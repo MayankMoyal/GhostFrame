@@ -132,7 +132,7 @@ The local engine starts on `http://localhost:8001` with WebSocket tracking at `w
 
 1. **Video Feed**: Add a **Window Capture** source → select the "Ghost Frame" OpenCV window.
 2. **Prop Overlay**: Add a **Browser Source** → URL: `http://localhost:8000/app/overlay.html` → Set width/height to match your canvas → Check "Shutdown source when not visible".
-
+3. **Control Panel**: Open `http://localhost:8000/app/panel.html` in a separate browser window outside your OBS capture so viewers don’t see your voice and text controls.
 ---
 
 ## Configuration
